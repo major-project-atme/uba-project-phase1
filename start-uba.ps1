@@ -10,8 +10,7 @@
 #   4. notification-service      (Node.js - port 4002)
 #   5. report-service            (Node.js - port 4003)
 #   6. chatbot-service           (Node.js - port 4004)
-#   7. soc-dashboard             (React Vite - port 5173)
-#   8. collector-agent           (Node.js - Admin required)
+#   7. collector-agent           (Node.js - Admin required)
 
 # -------------------------------------------------------
 # CONFIGURE THIS PATH — update if your project moved
@@ -88,17 +87,9 @@ Start-Sleep -Seconds 2
 Write-Host "      chatbot-service started" -ForegroundColor Green
 
 # -------------------------------------------------------
-# 7. soc-dashboard (React)
+# 7. collector-agent (must run as Admin — already elevated)
 # -------------------------------------------------------
-Write-Host "[7/8] Starting SOC Dashboard (port 5173)..." -ForegroundColor Green
-Start-Process powershell -ArgumentList "-NoExit", "-Command", "cd '$ProjectRoot\soc-dashboard'; npm run dev" -WindowStyle Normal
-Start-Sleep -Seconds 2
-Write-Host "      SOC Dashboard started" -ForegroundColor Green
-
-# -------------------------------------------------------
-# 8. collector-agent (must run as Admin — already elevated)
-# -------------------------------------------------------
-Write-Host "[8/8] Starting collector-agent (Admin)..." -ForegroundColor Green
+Write-Host "[7/7] Starting collector-agent (Admin)..." -ForegroundColor Green
 Start-Process powershell -ArgumentList "-NoExit", "-Command", "cd '$ProjectRoot\collector-agent'; npm start" -WindowStyle Normal
 Start-Sleep -Seconds 2
 Write-Host "      collector-agent started" -ForegroundColor Green
@@ -108,18 +99,9 @@ Write-Host "      collector-agent started" -ForegroundColor Green
 # -------------------------------------------------------
 Write-Host ""
 Write-Host "========================================" -ForegroundColor Cyan
-Write-Host "  All 8 services started!" -ForegroundColor Green
+Write-Host "  All 7 services started!" -ForegroundColor Green
 Write-Host "========================================" -ForegroundColor Cyan
 Write-Host ""
-Write-Host "  Dashboard:    http://localhost:5173" -ForegroundColor White
-Write-Host "  MongoDB UI:   http://localhost:8081" -ForegroundColor White
-Write-Host "  Reports PDF:  http://localhost:4003/api/reports/pdf" -ForegroundColor White
-Write-Host "  Chatbot:      http://localhost:4004/health" -ForegroundColor White
-Write-Host ""
-Write-Host "Opening dashboard in browser..." -ForegroundColor Yellow
-Start-Sleep -Seconds 5
-Start-Process "http://localhost:5173"
-
 Write-Host ""
 Write-Host "To STOP all services: close each terminal window" -ForegroundColor Gray
 Write-Host "or run: docker compose down (for Docker services)" -ForegroundColor Gray

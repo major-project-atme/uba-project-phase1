@@ -14,7 +14,6 @@ The project is split into two main directories:
    - **`notification-service`**: Handles sending notifications (e.g., via Telegram).
    - **`report-service`**: Generates downloadable PDF reports for security incidents.
    - **`chatbot-service`**: AI chatbot interface for SOC analysts to query logs.
-   - **`soc-dashboard`**: React/Vite-based web interface for live monitoring.
 3. **Automated Tasks**:
    - **`setup-monthly-finetune.ps1`**: A PowerShell script that schedules automatic monthly ML model retraining (fine-tuning) on real user behavior data.
 
@@ -47,7 +46,6 @@ Before running the system for the first time, you need to install the dependenci
    cd ../notification-service && npm install
    cd ../report-service && npm install
    cd ../chatbot-service && npm install
-   cd ../soc-dashboard && npm install
    ```
 3. Set up your `.env` files based on the `.env.example` files provided in the respective service directories.
 
@@ -59,8 +57,7 @@ To make starting the services easy, a single PowerShell script is provided at th
 2. Right-click on **`start-uba.ps1`**.
 3. Select **"Run with PowerShell"**.
 4. The script requires Administrator privileges (needed by the `collector-agent` to read Windows Event Logs). Click **"Yes"** on the Windows UAC prompt.
-5. The script will open 8 separate terminal windows and start all Docker containers, microservices, the AI engine, and the frontend dashboard automatically.
-6. The dashboard will automatically open in your browser at `http://localhost:5173`.
+5. The script will open 7 separate terminal windows and start all Docker containers, microservices, and the AI engine automatically.
 
 ---
 
