@@ -1,0 +1,31 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv*/
+.env
+.pytest_cache/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDEs and Editors
+.vscode/
+.idea/
+
+# Docker
+.docker/
+docker-compose.override.yml
+
+# Heavy datasets
+archive.zip
+ai-engine/anomaly_detection/data/archive.zip
+ai-engine/anomaly_detection/data/cert_dataset/
+ai-engine/anomaly_detection/data/r4.2/

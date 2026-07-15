@@ -1,0 +1,8 @@
+{
+  "name": "uba-project-root",
+  "version": "1.0.0",
+  "description": "Root folder for UBA microservices",
+  "scripts": {
+    "verify": "node verify.js"
+  }
+}

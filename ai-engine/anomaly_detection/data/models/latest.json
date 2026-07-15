@@ -1,0 +1,6 @@
+{
+  "version": "v20260709_1715",
+  "model_path": "anomaly_detection/data/models\\v20260709_1715.keras",
+  "threshold": 0.0011760910056182183,
+  "trained_at": "2026-07-09T11:45:19.395117"
+}

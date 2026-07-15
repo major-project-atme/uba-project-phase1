@@ -1,0 +1,22 @@
+{
+  "name": "report-service",
+  "version": "1.0.0",
+  "description": "Generates PDF and CSV security incident reports for SOC analysts.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.5.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "morgan": "^1.10.0",
+    "pdfkit": "^0.15.0",
+    "json2csv": "^6.0.0-alpha.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}

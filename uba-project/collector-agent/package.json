@@ -1,0 +1,15 @@
+{
+  "name": "collector-agent",
+  "version": "1.0.0",
+  "description": "Runs on Windows. Uses PowerShell (Get-WinEvent) to read real Windows Event Log entries (login, USB, file access) and forwards them to log-ingestion-service.",
+  "main": "src/collector.js",
+  "scripts": {
+    "start": "node src/collector.js",
+    "once": "node src/collector.js --once"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "node-cron": "^3.0.3"
+  }
+}
